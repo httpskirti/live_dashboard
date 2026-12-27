@@ -1,0 +1,4 @@
+scenario,night_orders,cm_per_night_order,total_cm
+Everyone pays night fee,27305.0,-13.486899438271,-368265.525385134
+Everyone gets free delivery,31362.0,-28.452453544073,-892315.7660252135
+Actual mix (half free),29343.0,-21.521774515217,-631513.4295999978

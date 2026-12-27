@@ -1,0 +1,17 @@
+store_id,city,night_orders,breakeven,low,base,high,below_low,below_base,below_high
+SBEN00,Bengaluru,2517,47.1,39.7,43.2,45.7,True,True,True
+SBEN01,Bengaluru,2588,46.0,40.8,44.5,47.0,True,True,False
+SBEN02,Bengaluru,2494,47.0,39.3,42.8,45.3,True,True,True
+SBEN03,Bengaluru,2471,46.1,39.0,42.5,44.9,True,True,True
+SGUR00,Gurugram,1269,47.5,21.5,22.2,23.4,True,True,True
+SGUR01,Gurugram,1340,50.2,22.7,23.5,24.7,True,True,True
+SGUR02,Gurugram,1308,46.6,22.2,22.9,24.1,True,True,True
+SGUR03,Gurugram,1322,48.6,22.4,23.1,24.4,True,True,True
+SHYD00,Hyderabad,1260,47.5,20.1,21.8,22.7,True,True,True
+SHYD01,Hyderabad,1263,46.3,20.2,21.9,22.7,True,True,True
+SHYD02,Hyderabad,1240,46.2,19.8,21.5,22.3,True,True,True
+SHYD03,Hyderabad,1298,45.4,20.7,22.5,23.4,True,True,True
+SMUM00,Mumbai,2169,46.6,36.7,38.1,38.4,True,True,True
+SMUM01,Mumbai,2248,48.4,38.1,39.5,39.8,True,True,True
+SMUM02,Mumbai,2311,46.5,39.1,40.6,40.9,True,True,True
+SMUM03,Mumbai,2245,50.3,38.0,39.5,39.7,True,True,True
